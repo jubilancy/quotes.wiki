@@ -1,5 +1,4 @@
-`# quotes-plumbum-flagged-long-passages.md`
-# Flagged Long Passages (500+ characters)
+# `quotes-plumbum-flagged-long-passages.md`
 
 These excerpts were too long to include as quotes. Use the link (or note) to find the original and pull the specific line you want.
 
